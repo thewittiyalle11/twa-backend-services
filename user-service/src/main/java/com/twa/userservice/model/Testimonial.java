@@ -4,6 +4,7 @@ import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "testimonials")
@@ -26,6 +27,9 @@ public class Testimonial {
 
     @Column(name = "avatar_url", length = 1024)
     private String avatarUrl;
+
+    @Column(name = "created_at")
+    private LocalDateTime createdAt;
 
     public String getId() { return id; }
     public String getCustomerName() { return customerName; }
