@@ -1,0 +1,21 @@
+# Maven build output
+/target/
+.maven/
+
+# Packaged archives
+*.jar
+*.war
+*.ear
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
