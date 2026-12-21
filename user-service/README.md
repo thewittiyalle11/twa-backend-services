@@ -38,3 +38,5 @@ API:
 Product reads are public and use the `products`, `product_images`, `product_sizes`, and `categories` tables. Social settings are read from `social_settings`.
 
 Admin endpoints require `ADMIN_USERNAME`, `ADMIN_PASSWORD`, and `ADMIN_SESSION_SECRET` environment variables. Admin sessions are signed, expire after eight hours, and use a `Secure` cookie by default; set `ADMIN_COOKIE_SECURE=false` for local HTTP development (the `dev` profile does this automatically). The local admin product-list endpoint is `/api/admin/products`; the storefront's paginated `/api/products` endpoint remains public.
+
+The default CORS allowlist includes the local storefront (`http://localhost:3001`) and admin panel (`http://localhost:3002`). Set `CORS_ALLOWED_ORIGINS` to a comma-separated list when using different frontend origins.
